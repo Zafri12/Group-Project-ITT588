@@ -1,0 +1,12 @@
+[
+  {
+    "id": "NORTH_OFFICE",
+    "name": "North Office",
+    "prefix": "N"
+  },
+  {
+    "id": "SOUTH_OFFICE",
+    "name": "South Office",
+    "prefix": "S"
+  }
+]

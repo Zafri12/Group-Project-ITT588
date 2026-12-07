@@ -1,0 +1,218 @@
+[
+  {
+    "id": "T001",
+    "serviceId": "SV_001",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T002",
+    "serviceId": "SV_001",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 1
+  },
+  {
+    "id": "T003",
+    "serviceId": "SV_001",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T004",
+    "serviceId": "SV_001",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T005",
+    "serviceId": "SV_002",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T006",
+    "serviceId": "SV_002",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T007",
+    "serviceId": "SV_002",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T008",
+    "serviceId": "SV_002",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T009",
+    "serviceId": "SV_003",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T010",
+    "serviceId": "SV_003",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T011",
+    "serviceId": "SV_003",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T012",
+    "serviceId": "SV_003",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T013",
+    "serviceId": "SV_004",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T014",
+    "serviceId": "SV_004",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T015",
+    "serviceId": "SV_004",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T016",
+    "serviceId": "SV_004",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T017",
+    "serviceId": "SV_005",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T018",
+    "serviceId": "SV_005",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T019",
+    "serviceId": "SV_005",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T020",
+    "serviceId": "SV_005",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T021",
+    "serviceId": "SV_006",
+    "date": "2026-12-07",
+    "startTime": "09:00",
+    "endTime": "09:20",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T022",
+    "serviceId": "SV_006",
+    "date": "2026-12-07",
+    "startTime": "09:20",
+    "endTime": "09:40",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T023",
+    "serviceId": "SV_006",
+    "date": "2026-12-07",
+    "startTime": "09:40",
+    "endTime": "10:00",
+    "capacity": 1,
+    "otherReserved": 0
+  },
+  {
+    "id": "T024",
+    "serviceId": "SV_006",
+    "date": "2026-12-07",
+    "startTime": "10:00",
+    "endTime": "10:20",
+    "capacity": 1,
+    "otherReserved": 0
+  }
+]

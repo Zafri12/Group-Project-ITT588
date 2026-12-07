@@ -1,0 +1,80 @@
+[
+  {
+    "id": "SV_001",
+    "title": "Academic Consultation",
+    "description": "Meet an academic advisor to discuss your study plan, results or programme concerns.",
+    "category": "CAT_AC",
+    "officeId": "NORTH_OFFICE",
+    "checklist": [
+      "Bring your student ID",
+      "Write down the questions you want to ask",
+      "Bring your latest result slip if you have one"
+    ],
+    "imagePath": "assets/img/sv_001.png"
+  },
+  {
+    "id": "SV_002",
+    "title": "Course Registration Enquiry",
+    "description": "Get help with adding, dropping or checking your course registration for the semester.",
+    "category": "CAT_AC",
+    "officeId": "SOUTH_OFFICE",
+    "checklist": [
+      "Bring your student ID",
+      "Note the course codes you want to change",
+      "Have your timetable ready"
+    ],
+    "imagePath": "assets/img/sv_002.png"
+  },
+  {
+    "id": "SV_003",
+    "title": "Computer and Wi-Fi Support",
+    "description": "Get help with laptop, software or campus Wi-Fi connection problems.",
+    "category": "CAT_IT",
+    "officeId": "NORTH_OFFICE",
+    "checklist": [
+      "Bring your student ID",
+      "Bring the laptop or device with the problem",
+      "Describe the issue and when it started"
+    ],
+    "imagePath": "assets/img/sv_003.png"
+  },
+  {
+    "id": "SV_004",
+    "title": "Student Account Support",
+    "description": "Get help with your student portal login, password reset or account access.",
+    "category": "CAT_IT",
+    "officeId": "NORTH_OFFICE",
+    "checklist": [
+      "Bring your student ID",
+      "Note which system you cannot access",
+      "Write down any error message you see"
+    ],
+    "imagePath": "assets/img/sv_004.png"
+  },
+  {
+    "id": "SV_005",
+    "title": "Student ID Card Services",
+    "description": "Apply for, replace or update your student ID card.",
+    "category": "CAT_SS",
+    "officeId": "SOUTH_OFFICE",
+    "checklist": [
+      "Bring your old card if you still have it",
+      "Bring a document that shows your name and matric number",
+      "Prepare to have your photo taken"
+    ],
+    "imagePath": "assets/img/sv_005.png"
+  },
+  {
+    "id": "SV_006",
+    "title": "Student Confirmation Letter",
+    "description": "Request an official letter confirming that you are currently a student.",
+    "category": "CAT_SS",
+    "officeId": "SOUTH_OFFICE",
+    "checklist": [
+      "Bring your student ID",
+      "Know the purpose of the letter",
+      "Note who the letter should be addressed to"
+    ],
+    "imagePath": "assets/img/sv_006.png"
+  }
+]

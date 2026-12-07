@@ -1,0 +1,14 @@
+[
+  {
+    "id": "CAT_AC",
+    "name": "Academic"
+  },
+  {
+    "id": "CAT_IT",
+    "name": "IT Support"
+  },
+  {
+    "id": "CAT_SS",
+    "name": "Student Services"
+  }
+]
