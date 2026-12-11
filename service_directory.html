@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Directory</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Campus Queue
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="service_directory.html">Service Directory</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_details.html">Service and Slot Details</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="my_appointments.html">My Appointments</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="queue_summary.html">Queue and Summary</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-light ms-lg-3 mt-2 mt-lg-0"
+                    id="theme-button" type="button">
+                    Change Theme
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <div class="directory-content">
+
+            <!-- Page Heading -->
+            <section class="directory-heading">
+
+                <h1>Service Directory</h1>
+
+                <p>
+                    Browse the available campus services and find
+                    the service you need.
+                </p>
+
+            </section>
+
+
+            <!-- Search Section -->
+            <section class="search-section p-4 rounded shadow mb-4">
+
+                <h2>Find a Service</h2>
+
+                <label for="search" class="form-label">
+                    Search Service:
+                </label>
+
+                <input
+                    type="text"
+                    id="search"
+                    name="search"
+                    class="form-control"
+                    placeholder="Enter service name or description..."
+                >
+
+            </section>
+
+
+            <!-- Filter and Sorting Section -->
+            <section class="filter-section p-4 rounded shadow mb-5">
+
+                <h2>Filter Services</h2>
+
+                <div class="row g-3">
+
+                    <!-- Category Filter -->
+                    <div class="col-12 col-md-6 col-lg-3">
+
+                        <label for="category" class="form-label">
+                            Category:
+                        </label>
+
+                        <select id="category" name="category" class="form-select">
+
+                            <option value="">All Categories</option>
+                            <option value="CAT_AC">Academic</option>
+                            <option value="CAT_IT">IT Support</option>
+                            <option value="CAT_SS">Student Services</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Office Filter -->
+                    <div class="col-12 col-md-6 col-lg-3">
+
+                        <label for="office" class="form-label">
+                            Office:
+                        </label>
+
+                        <select id="office" name="office" class="form-select">
+
+                            <option value="">All Offices</option>
+                            <option value="NORTH_OFFICE">North Office</option>
+                            <option value="SOUTH_OFFICE">South Office</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Availability Filter -->
+                    <div class="col-12 col-md-6 col-lg-3">
+
+                        <label for="availability" class="form-label">
+                            Availability:
+                        </label>
+
+                        <select id="availability" name="availability" class="form-select">
+
+                            <option value="">All Services</option>
+                            <option value="available">Available</option>
+                            <option value="full">Fully Booked</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Sorting -->
+                    <div class="col-12 col-md-6 col-lg-3">
+
+                        <label for="sort" class="form-label">
+                            Sort By:
+                        </label>
+
+                        <select id="sort" name="sort" class="form-select">
+
+                            <option value="title">Service Title (A-Z)</option>
+                            <option value="category">Category</option>
+                            <option value="availability">Available Slots</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Available Services -->
+            <section class="services-section">
+
+                <h2>Available Services</h2>
+
+                <p id="result-count">
+
+                <!-- Academic Services -->
+                <section class="service-category">
+
+                    <h3>Academic Services</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Service 1 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_001">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Academic Consultation</h4>
+
+                                    <p>Service ID: SV_001</p>
+                                    <p>Category: Academic</p>
+                                    <p>Office: North Office</p>
+
+                                    <p>
+                                        Meet an academic advisor to discuss your
+                                        study plan, results or programme concerns.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 3 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_001"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- Service 2 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_002">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Course Registration Enquiry</h4>
+
+                                    <p>Service ID: SV_002</p>
+                                    <p>Category: Academic</p>
+                                    <p>Office: South Office</p>
+
+                                    <p>
+                                        Get help with adding, dropping or checking
+                                        your course registration for the semester.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 4 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_002"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- IT Support Services -->
+                <section class="service-category">
+
+                    <h3>IT Support Services</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Service 3 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_003">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Computer and Wi-Fi Support</h4>
+
+                                    <p>Service ID: SV_003</p>
+                                    <p>Category: IT Support</p>
+                                    <p>Office: North Office</p>
+
+                                    <p>
+                                        Get help with laptop, software or campus
+                                        Wi-Fi connection problems.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 4 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_003"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- Service 4 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_004">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Student Account Support</h4>
+
+                                    <p>Service ID: SV_004</p>
+                                    <p>Category: IT Support</p>
+                                    <p>Office: North Office</p>
+
+                                    <p>
+                                        Get help with your student portal login,
+                                        password reset or account access.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 4 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_004"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Student Services -->
+                <section class="service-category">
+
+                    <h3>Student Services</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Service 5 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_005">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Student ID Card Services</h4>
+
+                                    <p>Service ID: SV_005</p>
+                                    <p>Category: Student Services</p>
+                                    <p>Office: South Office</p>
+
+                                    <p>
+                                        Apply for, replace or update your
+                                        student ID card.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 4 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_005"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- Service 6 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+
+                            <article class="service-card card h-100"
+                                data-service-id="SV_006">
+
+                                <div class="card-body">
+
+                                    <h4 class="card-title">Student Confirmation Letter</h4>
+
+                                    <p>Service ID: SV_006</p>
+                                    <p>Category: Student Services</p>
+                                    <p>Office: South Office</p>
+
+                                    <p>
+                                        Request an official letter confirming
+                                        that you are currently a student.
+                                    </p>
+
+                                    <p class="availability-text">
+                                        Available Slots: 4 / 4
+                                    </p>
+
+                                    <a href="service_details.html?serviceId=SV_006"
+                                        class="btn btn-primary">
+                                        View Details
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="text-center p-4 bg-primary text-white">
+
+        <p class="mb-0">@ITT588 Project 2026</p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>

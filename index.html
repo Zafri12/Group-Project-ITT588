@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Campus Queue
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_directory.html">Service Directory</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href= "#service_details">Service and Slot Details</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#appointments">My Appointments</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#queue_summary">Queue and Summary</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-light ms-lg-3 mt-2 mt-lg-0"
+                    id="theme-button" type="button">
+                    Change Theme
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <section class="homepage-image text-center">
+
+            <div class="homepage-image-title">
+                <h1>Campus Service Queue and Appointments Planner</h1>
+            </div>
+
+        </section>
+
+        <!-- Main Page Content -->
+        <div class="page-content">
+
+            <!-- Purpose and Notice -->
+            <section class="row g-4 purpose-section">
+
+                <!-- Purpose -->
+                <div class="col-12 col-md-6">
+
+                    <div class="intro h-100 p-4 rounded shadow">
+
+                        <h2>Plan a campus service visit</h2>
+
+                        <p>
+                            Purpose: To help users book 20-minute slot for academic,
+                            IT support and Student services. The website display
+                            the slots available for booking and allow user to
+                            schedules appoinment and show user their queue number.
+                            User can reschedule or cancel the appointments.
+                        </p>
+
+                        <a class="btn btn-primary mt-2"
+                            href="service_directory.html">
+                            Explore Services
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- Notice -->
+                <div class="col-12 col-md-6">
+
+                    <div class="notice h-100 p-4 rounded shadow">
+
+                        <h2>Simulation notice</h2>
+
+                        <p>
+                            This is a local classroom simulation. No real campus
+                            booking, staff account or live queue exists.
+                            The fixed simulation date is 7 December 2026.
+                        </p>
+
+                        <p>
+                            There are no login required.
+                        </p>
+
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Demo User -->
+            <section class="demo-user p-4 rounded shadow">
+
+                <h2>Choose your demo user</h2>
+
+                <label for="user" class="form-label">
+                    Demo user
+                </label>
+
+                <select id="user" class="form-select">
+                    <option>DEMO01</option>
+                    <option>DEMO02</option>
+                    <option>DEMO03</option>
+                </select>
+
+                <p>
+                    Selected: <strong id="selected-user">DEMO01</strong>
+                </p>
+
+            </section>
+
+
+            <!-- Appointment Counts -->
+            <section class="appointment-section">
+
+                <h2 id="counts-heading">Appointment Counts</h2>
+
+                <div class="row g-3">
+
+                    <!-- Active -->
+                    <div class="col-12 col-md-4">
+                        <div class="count h-100 p-4 rounded shadow">
+
+                            <span class="count-label">✓ Active</span>
+
+                            <strong id="count_active">0</strong>
+
+                            <span class="count-note">Booked or Checked In</span>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Completed -->
+                    <div class="col-12 col-md-4">
+                        <div class="count h-100 p-4 rounded shadow">
+
+                            <span class="count-label">✓ Completed</span>
+
+                            <strong id="count_completed">0</strong>
+
+                            <span class="count-note">Served in the queue</span>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Cancelled -->
+                    <div class="col-12 col-md-4">
+                        <div class="count h-100 p-4 rounded shadow">
+
+                            <span class="count-label">✕ Cancelled</span>
+
+                            <strong id="count_cancelled">0</strong>
+
+                            <span class="count-note">Place released</span>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+     <footer class="text-center p-4 bg-primary text-white">
+
+        <p class="mb-0">@ITT588 Project 2026</p>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/index.js"></script>
+
+</body>
+</html>
