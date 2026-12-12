@@ -8,9 +8,10 @@
 
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-    crossorigin="anonymous">
+    rel="stylesheet">
+
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -150,18 +151,15 @@
                     Demo user
                 </label>
 
-                <select id="user" class="form-select">
+                <select id="user" class="form-select" onchange="showUser()">
                     <option>DEMO01</option>
                     <option>DEMO02</option>
                     <option>DEMO03</option>
                 </select>
 
-                <p>
-                    Selected: <strong id="selected-user">DEMO01</strong>
-                </p>
+                <p id="selected-user"></p>
 
             </section>
-
 
             <!-- Appointment Counts -->
             <section class="appointment-section">
@@ -174,11 +172,11 @@
                     <div class="col-12 col-md-4">
                         <div class="count h-100 p-4 rounded shadow">
 
-                            <span class="count-label">✓ Active</span>
+                            <span class="count-label">Active</span>
 
                             <strong id="count_active">0</strong>
 
-                            <span class="count-note">Booked or Checked In</span>
+                            <span class="count-note">Count of booked or checked in appointment</span>
 
                         </div>
                     </div>
@@ -188,11 +186,11 @@
                     <div class="col-12 col-md-4">
                         <div class="count h-100 p-4 rounded shadow">
 
-                            <span class="count-label">✓ Completed</span>
+                            <span class="count-label">Completed</span>
 
                             <strong id="count_completed">0</strong>
 
-                            <span class="count-note">Served in the queue</span>
+                            <span class="count-note">Count of complete appointments</span>
 
                         </div>
                     </div>
@@ -202,11 +200,11 @@
                     <div class="col-12 col-md-4">
                         <div class="count h-100 p-4 rounded shadow">
 
-                            <span class="count-label">✕ Cancelled</span>
+                            <span class="count-label">Cancelled</span>
 
                             <strong id="count_cancelled">0</strong>
 
-                            <span class="count-note">Place released</span>
+                            <span class="count-note">Count of cancelled appoinments</span>
 
                         </div>
                     </div>
@@ -226,14 +224,13 @@
         <p class="mb-0">@ITT588 Project 2026</p>
 
     </footer>
+    <script src="index.js"></script>
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
-
-    <!-- Custom JavaScript -->
-    <script src="js/index.js"></script>
+</body>
+</html>
+    
 
 </body>
 </html>
