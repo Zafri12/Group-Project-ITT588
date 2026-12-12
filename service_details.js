@@ -1,4 +1,5 @@
-
+// Person 2: Service and Slot Details view (service-details.html)
+// URL: service-details.html?id=SV_001  (optional: &slot=T003 to preselect a slot)
 
 const STORAGE_KEY = "itt588.queue.v1";
 const SIM_DATE_TEXT = "7 December 2026";
@@ -155,6 +156,7 @@ function openConfirm() {
   $("cf-time").textContent = `${slot.startTime}-${slot.endTime}`;
   $("cf-error").classList.add("d-none");
   $("cf-confirm").disabled = false;
+  if (!modal) { showProblem("Bootstrap did not load", "The booking dialog needs Bootstrap's JavaScript. Check your internet connection or the vendor/ path.", true); return; }
   modal.show();
 }
 
@@ -183,7 +185,7 @@ function confirmBooking() {
     announce(err.textContent);
     return;
   }
-  modal.hide();
+  modal?.hide();
   $("book-result-text").textContent = result.message || "Appointment booked.";
   $("book-result").classList.remove("d-none");
   announce(result.message || "Appointment booked.");
@@ -229,7 +231,8 @@ async function init() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  modal = new bootstrap.Modal($("confirm-modal"));
+  init();   // start loading data first, so a Bootstrap failure cannot block the page
+  modal = window.bootstrap ? new window.bootstrap.Modal($("confirm-modal")) : null;
   let theme = applyTheme(readState().theme);
   $("theme-toggle").addEventListener("click", () => {
     const next = THEMES[(THEMES.findIndex((t) => t.id === theme) + 1) % THEMES.length].id;
@@ -250,5 +253,4 @@ document.addEventListener("DOMContentLoaded", () => {
   $("cf-confirm").addEventListener("click", confirmBooking);
   $("retry-btn").addEventListener("click", init);
   window.addEventListener("storage", () => { if (data && service) { renderService(); renderSlots(); } });
-  init();
 });
