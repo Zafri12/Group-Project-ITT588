@@ -1,5 +1,5 @@
-// Person 2: Service and Slot Details view (service-details.html)
-// URL: service-details.html?id=SV_001  (optional: &slot=T003 to preselect a slot)
+// Person 2: Service and Slot Details view (service_details.html)
+// URL: service_details.html?id=SV_001  (optional: &slot=T003 to preselect a slot)
 
 const STORAGE_KEY = "itt588.queue.v1";
 const SIM_DATE_TEXT = "7 December 2026";
