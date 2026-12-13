@@ -199,8 +199,8 @@ async function init() {
   $("problem").classList.add("d-none");
   try {
     const [services, slots, offices, categories] = await Promise.all([
-      loadJSON("data/services.json"), loadJSON("data/slots.json"),
-      loadJSON("data/offices.json"), loadJSON("data/categories.json"),
+      loadJSON("js/services.json"), loadJSON("js/slots.json"),
+      loadJSON("js/offices.json"), loadJSON("js/categories.json"),
     ]);
     data = { services, slots, offices, categories };
     validateCatalogue(data);
