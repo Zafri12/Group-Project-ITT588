@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue and Summary</title>
+
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="page4" onload="startPage()">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Campus Queue
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_directory.html">Service Directory</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_details.html">Service and Slot Details</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="my_appointments.html">My Appointments</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="queue_summary.html">Queue and Summary</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-light ms-lg-3 mt-2 mt-lg-0"
+                    id="theme-button" type="button" onclick="changeTheme()">
+                    Change Theme
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+
+        <div class="queue-content">
+
+            <section class="queue-heading">
+                <h1>Queue and Summary</h1>
+                <p>See who is waiting at each office, serve the next ticket and print your appointment history.</p>
+                <p class="alert alert-info">Classroom simulation only. Simulation date: 7 December 2026. No real queue exists.</p>
+                <p>Showing records for <strong id="current-user">DEMO01</strong></p>
+            </section>
+
+            <div id="message" role="status" aria-live="polite"></div>
+
+            <section class="queue-section no-print p-4 rounded shadow">
+                <h2>Office Queue</h2>
+                <label for="office" class="form-label">Office</label>
+                <select id="office" class="form-select" onchange="showQueue()">
+                    <option value="NORTH_OFFICE">North Office</option>
+                    <option value="SOUTH_OFFICE">South Office</option>
+                </select>
+                <div id="queue-list"></div>
+                <p>Serve Next is a shared simulation control. It completes the first ticket in the selected office for every user.</p>
+                <button class="btn btn-primary" type="button" onclick="serveNext()">Serve Next</button>
+            </section>
+
+            <section class="queue-section p-4 rounded shadow">
+                <h2>My Summary</h2>
+                <div id="summary"></div>
+                <button class="btn btn-outline-primary no-print" type="button" onclick="window.print()">Print My Summary</button>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="text-center p-4 bg-primary text-white">
+
+        <p class="mb-0">@ITT588 Project 2026</p>
+
+    </footer>
+
+    <script src="queue_summary.js"></script>
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -182,3 +182,109 @@ footer p {
     margin-top: 4px;
 }
 
+
+
+/* queue_summary css */
+.queue-content {
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.queue-heading {
+    margin-bottom: 24px;
+}
+
+.queue-heading h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.queue-section {
+    margin-bottom: 32px;
+}
+
+.queue-section h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.queue-section select {
+    min-height: 44px;
+    min-width: 240px;
+    max-width: 100%;
+    margin-bottom: 16px;
+}
+
+.summary-notice {
+    font-size: 14px;
+}
+
+/* about css */
+.about-content {
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.about-section {
+    margin-bottom: 32px;
+}
+
+.about-section h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.about-section h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.about-section li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* high contrast and print for queue_summary and about */
+html[data-theme="high-contrast"] body.page4 {
+    background: #000;
+    color: #fff;
+}
+
+html[data-theme="high-contrast"] .page4 .table {
+    --bs-table-bg: #000;
+    --bs-table-color: #fff;
+    --bs-table-border-color: #fff;
+}
+
+html[data-theme="high-contrast"] .page4 .shadow {
+    background: #000;
+    border: 2px solid #fff;
+}
+
+html[data-theme="high-contrast"] .page4 .alert {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+html[data-theme="high-contrast"] .page4 select {
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+@media print {
+    .page4 nav,
+    .page4 footer,
+    .page4 .no-print,
+    .page4 #message {
+        display: none !important;
+    }
+
+    .page4 {
+        background: #fff;
+        color: #000;
+    }
+}
