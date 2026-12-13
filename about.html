@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About and Help</title>
+
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="page4" onload="startPage()">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Campus Queue
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_directory.html">Service Directory</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_details.html">Service and Slot Details</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="my_appointments.html">My Appointments</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="queue_summary.html">Queue and Summary</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="about.html">About</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-light ms-lg-3 mt-2 mt-lg-0"
+                    id="theme-button" type="button" onclick="changeTheme()">
+                    Change Theme
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+
+        <div class="about-content">
+
+            <section class="about-section">
+                <h1>About and Help</h1>
+                <p>Campus Service Queue and Appointment Planner, ITT588 Front End Technologies, Group 9.</p>
+            </section>
+
+            <section class="about-section">
+                <h2>Team</h2>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Member</th>
+                            <th>Student ID</th>
+                            <th>Contribution</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Member 1</td>
+                            <td>0000000000</td>
+                            <td>Home and Service Directory</td>
+                        </tr>
+                        <tr>
+                            <td>Member 2</td>
+                            <td>0000000000</td>
+                            <td>Service and Slot Details, data</td>
+                        </tr>
+                        <tr>
+                            <td>Member 3</td>
+                            <td>0000000000</td>
+                            <td>My Appointments, check in</td>
+                        </tr>
+                        <tr>
+                            <td>Member 4</td>
+                            <td>0000000000</td>
+                            <td>Queue and Summary, About</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="about-section">
+                <h2>Credits</h2>
+                <ul>
+                    <li>Bootstrap 5.3.9 (MIT licence), included in the vendor folder.</li>
+                    <li>All services, offices and users are fictional.</li>
+                    <li>AI assistance: write the group's own disclosure here.</li>
+                </ul>
+            </section>
+
+            <section class="about-section">
+                <h2>Help</h2>
+                <ol>
+                    <li>Switch the demo user (DEMO01, DEMO02, DEMO03) on the Home page. This is not a login.</li>
+                    <li>The simulation date is fixed at 7 December 2026.</li>
+                    <li>Each slot holds one person. Some places are already taken, and one slot is full from the start.</li>
+                    <li>Reschedule works only on Booked appointments, to another slot of the same service.</li>
+                    <li>You cannot hold two overlapping appointments, even in different offices. Back to back times are allowed.</li>
+                    <li>Check in is manual. It gives you a ticket such as N-001 or S-001. Each office has its own numbers.</li>
+                    <li>Each office has its own queue, in order of check in.</li>
+                    <li>Serve Next completes the first ticket of the selected office. It is a simulation control.</li>
+                    <li>Everything is stored in this browser only. Clearing browser data removes it.</li>
+                </ol>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="text-center p-4 bg-primary text-white">
+
+        <p class="mb-0">@ITT588 Project 2026</p>
+
+    </footer>
+
+    <script src="about.js"></script>
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
