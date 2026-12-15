@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Appointments | Campus Queue</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page3">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Campus Queue
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="service_directory.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="my_appointments.html">
+                            My Appointments
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="queue_summary.html">
+                            My Queue
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                </ul>
+
+                <button id="theme-button"
+                    class="btn btn-outline-secondary ms-lg-3">
+                    Change Theme
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main class="container my-5 appointment-content">
+
+        <!-- Page Heading -->
+        <section class="appointment-heading mb-4">
+
+            <h1 class="fw-bold">
+                My Appointments
+            </h1>
+
+            <p class="text-muted">
+                View and manage your campus service appointments.
+            </p>
+
+        </section>
+
+
+        <!-- User Selection -->
+        <section class="user-selection mb-4">
+
+            <label for="user-select" class="form-label fw-bold">
+                Select Demo User
+            </label>
+
+            <select id="user-select" class="form-select">
+
+                <option value="DEMO01">DEMO01</option>
+                <option value="DEMO02">DEMO02</option>
+                <option value="DEMO03">DEMO03</option>
+
+            </select>
+
+        </section>
+
+
+        <!-- Appointment Summary -->
+        <section class="appointment-summary row g-3 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card summary-card h-100">
+                    <div class="card-body">
+
+                        <h6 class="text-muted">
+                            Upcoming
+                        </h6>
+
+                        <h2 id="upcoming-count">
+                            0
+                        </h2>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card summary-card h-100">
+                    <div class="card-body">
+
+                        <h6 class="text-muted">
+                            Completed
+                        </h6>
+
+                        <h2 id="completed-count">
+                            0
+                        </h2>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card summary-card h-100">
+                    <div class="card-body">
+
+                        <h6 class="text-muted">
+                            Cancelled
+                        </h6>
+
+                        <h2 id="cancelled-count">
+                            0
+                        </h2>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Appointment Management -->
+        <section class="appointment-section">
+
+            <h4 class="fw-bold mb-3">
+                Appointment History
+            </h4>
+
+
+            <!-- Appointment Tabs -->
+            <div class="d-flex flex-wrap gap-2 mb-3">
+
+                <button class="btn btn-primary appointment-tab active"
+                    data-status="upcoming">
+
+                    Upcoming
+
+                </button>
+
+
+                <button class="btn btn-outline-primary appointment-tab"
+                    data-status="completed">
+
+                    Completed
+
+                </button>
+
+
+                <button class="btn btn-outline-primary appointment-tab"
+                    data-status="cancelled">
+
+                    Cancelled
+
+                </button>
+
+            </div>
+
+
+            <!-- Appointment List -->
+            <div id="appointment-list">
+
+                <div class="text-center p-5">
+
+                    <p>
+                        Loading appointments...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Message Area -->
+        <div id="appointment-message"
+            class="mt-3"
+            role="status"
+            aria-live="polite">
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+
+        <p class="mb-0">
+            Campus Service Queue and Appointment Planner
+        </p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- My Appointments JavaScript -->
+    <script src="js/my_appointments.js"></script>
+
+</body>
+</html>
