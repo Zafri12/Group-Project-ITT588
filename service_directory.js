@@ -59,7 +59,7 @@ function enterSearch() {
                         <h3 class="card-title h5">${service.title}</h3>
                         <p>${service.description}</p>
                         <p>Available Slots: ${countFree(service.id)} / 4</p>
-                        <a href="service_details.html?serviceId=${service.id}"
+                        <a href="service_details.html?id=${service.id}"
                             class="btn btn-primary">View Details</a>
                     </div>
                 </article>
