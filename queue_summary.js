@@ -81,12 +81,12 @@ function changeTheme() {
 }
 
 async function loadData() {
-    let response = await fetch("js/services.json");
-    services = await response.json();
-    response = await fetch("js/slots.json");
-    slots = await response.json();
-    response = await fetch("js/offices.json");
-    offices = await response.json();
+    if (typeof SERVICES === "undefined" || typeof SLOTS === "undefined" || typeof OFFICES === "undefined") {
+        throw new Error("data.js not loaded");
+    }
+    services = SERVICES;
+    slots = SLOTS;
+    offices = OFFICES;
 }
 
 function getService(id) {
@@ -256,7 +256,7 @@ async function startPage() {
     try {
         await loadData();
     } catch (e) {
-        showMessage('Could not load the service data. Open the page with Live Server. <button class="btn btn-sm btn-outline-danger" type="button" onclick="startPage()">Retry</button>', true);
+        showMessage('Could not load the service data. Check that data.js is loaded before queue_summary.js. <button class="btn btn-sm btn-outline-danger" type="button" onclick="startPage()">Retry</button>', true);
         return;
     }
     if (!badData && !checkState()) {

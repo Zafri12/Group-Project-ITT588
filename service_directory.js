@@ -11,19 +11,14 @@ const loadMessage = document.getElementById('load-message');
 let services = [];
 let slots = [];
 
-async function loadServices() {
-    try {
-        const serviceResponse = await fetch('js/services.json');
-        const slotResponse = await fetch('js/slots.json');
-        if (!serviceResponse.ok || !slotResponse.ok)  throw new Error('file not found (' + response.status + ')');
-
-        services = await serviceResponse.json();
-        slots = await slotResponse.json();
-        loadMessage.textContent = '';
-
-    } catch (error) {
-        loadMessage.textContent = 'Cannot load services.json: ' + error.message;
+function loadServices() {
+    if (typeof SERVICES === 'undefined' || typeof SLOTS === 'undefined') {
+        loadMessage.textContent = 'Cannot load service data. Check that data.js is loaded before service_directory.js.';
+        return;
     }
+    services = SERVICES;
+    slots = SLOTS;
+    loadMessage.textContent = '';
 }
 
 function enterSearch() {

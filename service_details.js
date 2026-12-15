@@ -14,11 +14,6 @@ let service = null;       // current service
 let selectedSlotId = null;
 
 /* ---------- Data loading ---------- */
-async function loadJSON(path) {
-  const res = await fetch(path);
-  if (!res.ok) throw new Error(`Could not load ${path} (${res.status})`);
-  return res.json();
-}
 
 function validateCatalogue(d) {
   const ids = (arr) => new Set(arr.map((x) => x.id));
@@ -198,15 +193,12 @@ async function init() {
   $("loading").classList.remove("d-none");
   $("problem").classList.add("d-none");
   try {
-    const [services, slots, offices, categories] = await Promise.all([
-      loadJSON("js/services.json"), loadJSON("js/slots.json"),
-      loadJSON("js/offices.json"), loadJSON("js/category.json"),
-    ]);
-    data = { services, slots, offices, categories };
+    if (typeof SERVICES === "undefined" || typeof CATEGORIES === "undefined" || typeof SLOTS === "undefined" || typeof OFFICES === "undefined") throw new Error("data.js not loaded");
+    data = { services: SERVICES, slots: SLOTS, offices: OFFICES, categories: CATEGORIES };
     validateCatalogue(data);
   } catch (err) {
     console.error(err);
-    return showProblem("Could not load service data", "Please check your connection or that the app is running from a local server, then try again.", true);
+    return showProblem("Could not load service data", "Check that data.js is loaded before service_details.js, then try again.", true);
   }
 
   const params = new URLSearchParams(location.search);

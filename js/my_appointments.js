@@ -1,4 +1,3 @@
-
 "use strict";
 
 // ==========================================
@@ -13,7 +12,7 @@ const VALID_STATUSES = [
     "Booked",
     "Checked In",
     "Completed",
-    "Cancelled",
+    "Cancelled"
 ];
 
 let state = {
@@ -33,32 +32,15 @@ let activeTab = "upcoming";
 // 1. LOAD SHARED DATA
 // ==========================================
 
-async function loadData() {
-    try {
-        const [servicesResponse, slotsResponse, officesResponse] =
-            await Promise.all([
-                fetch("js/services.json"),
-                fetch("js/slots.json"),
-                fetch("js/offices.json")
-            ]);
-
-        if (!servicesResponse.ok ||
-            !slotsResponse.ok ||
-            !officesResponse.ok) {
-            throw new Error("Unable to load project data.");
-        }
-
-        services = await servicesResponse.json();
-        slots = await slotsResponse.json();
-        offices = await officesResponse.json();
-
-    } catch (error) {
-        console.error("Data loading error:", error);
-        showMessage(
-            "Unable to load appointment information. Check your JSON file paths.",
-            "danger"
-        );
+function loadData() {
+    if (typeof SERVICES === "undefined" || typeof SLOTS === "undefined" || typeof OFFICES === "undefined") {
+        console.error("data.js was not loaded.");
+        showMessage("Unable to load appointment information. Check that data.js is loaded before my_appointments.js.", "danger");
+        return;
     }
+    services = SERVICES;
+    slots = SLOTS;
+    offices = OFFICES;
 }
 
 
