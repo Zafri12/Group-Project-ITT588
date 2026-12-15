@@ -13,7 +13,7 @@ const VALID_STATUSES = [
     "Booked",
     "Checked In",
     "Completed",
-    "Cancelled"
+    "Cancelled",
 ];
 
 let state = {
