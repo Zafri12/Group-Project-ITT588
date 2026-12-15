@@ -200,7 +200,7 @@ async function init() {
   try {
     const [services, slots, offices, categories] = await Promise.all([
       loadJSON("js/services.json"), loadJSON("js/slots.json"),
-      loadJSON("js/offices.json"), loadJSON("js/categories.json"),
+      loadJSON("js/offices.json"), loadJSON("js/category.json"),
     ]);
     data = { services, slots, offices, categories };
     validateCatalogue(data);

@@ -6,6 +6,7 @@
   <title>Service Details | Campus Service Queue and Appointment Planner</title>
   <!-- Bootstrap 5.3.3. Before submission, download these two files into vendor/ and change the paths (brief: bundled assets). -->
   <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -21,9 +22,9 @@
         <div class="collapse navbar-collapse" id="nav-menu">
           <ul class="navbar-nav me-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link active" href="directory.html" aria-current="page">Services</a></li>
-            <li class="nav-item"><a class="nav-link" href="my-appointments.html">My Appointments</a></li>
-            <li class="nav-item"><a class="nav-link" href="queue.html">Queue</a></li>
+            <li class="nav-item"><a class="nav-link active" href="service_directory.html" aria-current="page">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="my_appointments.html">My Appointments</a></li>
+            <li class="nav-item"><a class="nav-link" href="queue_summary.html">Queue</a></li>
             <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           </ul>
           <button type="button" class="btn btn-outline-light btn-sm" id="theme-toggle" aria-pressed="false">
@@ -52,11 +53,11 @@
       <h1 class="h4" id="problem-title"></h1>
       <p id="problem-text"></p>
       <button type="button" class="btn btn-primary d-none" id="retry-btn">Retry</button>
-      <a class="btn btn-outline-primary" href="directory.html">Back to Service Directory</a>
+      <a class="btn btn-outline-primary" href="service_directory.html">Back to Service Directory</a>
     </div>
 
     <article id="detail" class="d-none" aria-labelledby="svc-title">
-      <a href="directory.html" class="d-inline-block mb-3">&larr; Back to Directory</a>
+      <a href="service_directory.html" class="d-inline-block mb-3">&larr; Back to Service Directory</a>
 
       <div class="row g-4">
         <div class="col-lg-7">
@@ -93,7 +94,7 @@
               <p class="small mt-2 mb-0" id="book-hint">Select an available slot to enable booking.</p>
               <div id="book-result" class="alert alert-success mt-3 d-none" role="alert">
                 <span id="book-result-text"></span>
-                <a href="my-appointments.html" class="alert-link">Go to My Appointments</a>
+                <a href="my_appointments.html" class="alert-link">Go to My Appointments</a>
               </div>
             </div>
           </section>
