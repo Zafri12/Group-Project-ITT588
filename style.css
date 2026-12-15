@@ -288,3 +288,124 @@ html[data-theme="high-contrast"] .page4 select {
         color: #000;
     }
 }
+
+
+/* service_details css */
+.details-content {
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 2000;
+    padding: 8px 16px;
+    background: #fff;
+    color: #000;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+#svc-title {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.details-content .card h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.svc-image {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.checklist-card {
+    margin-top: 24px;
+}
+
+.checklist-card li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.checklist-card li::before {
+    content: "\2610\00a0";
+}
+
+.user-banner {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.slot-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 130px;
+    min-height: 44px;
+    padding: 8px 12px;
+}
+
+.slot-state {
+    font-size: 13px;
+}
+
+.slot-btn.is-full {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* selected slot (Bootstrap does not style aria-pressed) */
+.slot-btn[aria-pressed="true"] {
+    background: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: #fff;
+}
+
+/* high contrast for service_details */
+html[data-theme="high-contrast"] body.page-details {
+    background: #000;
+    color: #fff;
+}
+
+html[data-theme="high-contrast"] .page-details .card,
+html[data-theme="high-contrast"] .page-details .modal-content {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff !important;
+}
+
+html[data-theme="high-contrast"] .page-details .alert {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+html[data-theme="high-contrast"] .page-details a:not(.btn):not(.nav-link):not(.navbar-brand) {
+    color: #ff0;
+}
+
+html[data-theme="high-contrast"] .page-details .slot-btn {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+html[data-theme="high-contrast"] .page-details .slot-btn[aria-pressed="true"] {
+    background: #fff;
+    color: #000;
+}
+
+html[data-theme="high-contrast"] .page-details .btn-close {
+    filter: invert(1);
+}
