@@ -12,7 +12,7 @@ const USERS = ["DEMO01", "DEMO02", "DEMO03"];
 const VALID_STATUSES = [
     "Booked",
     "Checked In",
-    "Completed",
+    "Completed",S
     "Cancelled"
 ];
 
