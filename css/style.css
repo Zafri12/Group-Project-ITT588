@@ -1,5 +1,5 @@
 /* homepage css*/
-.homepage-image {
+.homepage-background {
     width: 100%;
     min-height: 250px;
     display: flex;
@@ -8,11 +8,11 @@
     padding: 40px 20px;
 }
 
-.homepage-image-title {
+.homepage-background-title {
     width: 90%;
 }
 
-.homepage-image-title h1 {
+.homepage-background-title h1 {
     margin: 0;
     font-size: 50px;
 }
@@ -343,7 +343,7 @@ main:focus,
     cursor: not-allowed;
 }
 
-/* selected slot (Bootstrap does not style aria-pressed) */
+/* selected slot */
 .slot-btn[aria-pressed="true"] {
     background: var(--bs-primary);
     border-color: var(--bs-primary);
@@ -477,7 +477,6 @@ h6 {
     z-index: 9999;
 }
 
-/* black and magenta high contrast */
 /* high contrast theme for all pages */
 @media screen {
 html[data-theme="high-contrast"] body {
@@ -509,7 +508,7 @@ html[data-theme="high-contrast"] footer {
     border-bottom: 2px solid #e040fb;
 }
 
-html[data-theme="high-contrast"] .homepage-image {
+html[data-theme="high-contrast"] .homepage-background {
     background: linear-gradient(135deg, #000 30%, #4a0066);
 }
 
