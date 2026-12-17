@@ -289,6 +289,17 @@ function displayAppointments() {
                     data-id="${escapeHTML(appointment.appointmentId)}">
                     Cancel
                 </button>
+
+                <select class="form-select form-select-sm w-auto reschedule-select"
+                    id="new-${escapeHTML(appointment.appointmentId)}"
+                    aria-label="New time for ${escapeHTML(serviceName)}">
+                    ${rescheduleOptions(appointment)}
+                </select>
+
+                <button class="btn btn-outline-primary btn-sm reschedule-button"
+                    data-id="${escapeHTML(appointment.appointmentId)}">
+                    Reschedule
+                </button>
             `;
         }
 
@@ -297,6 +308,11 @@ function displayAppointments() {
                 <p class="text-success fw-bold mb-0">
                     Ticket: ${escapeHTML(appointment.ticketNumber || "Assigned")}
                 </p>
+
+                <button class="btn btn-outline-danger btn-sm cancel-button"
+                    data-id="${escapeHTML(appointment.appointmentId)}">
+                    Cancel
+                </button>
             `;
         }
 
@@ -422,7 +438,7 @@ function cancelAppointment(appointmentId) {
         item.userId === state.selectedUserId
     );
 
-    if (!appointment || appointment.status !== "Booked") {
+    if (!appointment || (appointment.status !== "Booked" && appointment.status !== "Checked In")) {
         showMessage("This appointment cannot be cancelled.", "warning");
         return;
     }
@@ -559,6 +575,12 @@ function setupAppointmentButtons() {
         if (cancelButton) {
             cancelAppointment(cancelButton.dataset.id);
         }
+
+        const rescheduleButton = event.target.closest(".reschedule-button");
+
+        if (rescheduleButton) {
+            rescheduleAppointmentNow(rescheduleButton.dataset.id);
+        }
     });
 }
 
@@ -596,3 +618,43 @@ async function startPage() {
 }
 
 document.addEventListener("DOMContentLoaded", startPage);
+
+
+function rescheduleOptions(appointment) {
+    const current = getSlot(appointment.slotId);
+    let html = "";
+
+    for (const slot of slots) {
+        if (current && slot.serviceId === current.serviceId && slot.id !== current.id &&
+            window.CampusBooking && window.CampusBooking.remainingFor(slot.id) > 0) {
+            html += `<option value="${slot.id}">${slot.startTime}</option>`;
+        }
+    }
+
+    if (html === "") {
+        html = '<option value="">None free</option>';
+    }
+
+    return html;
+}
+
+
+function rescheduleAppointmentNow(appointmentId) {
+    const select = document.getElementById("new-" + appointmentId);
+
+    if (!select || select.value === "") {
+        showMessage("No free slot to move to.", "warning");
+        return;
+    }
+
+    if (!window.CampusBooking) {
+        showMessage("Booking module is not loaded.", "danger");
+        return;
+    }
+
+    const result = window.CampusBooking.rescheduleAppointment(state.selectedUserId, appointmentId, select.value);
+
+    loadState();
+    displayAppointments();
+    showMessage(result.message, result.ok ? "success" : "warning");
+}

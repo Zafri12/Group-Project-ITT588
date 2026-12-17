@@ -7,18 +7,16 @@
     <title>Home</title>
 
     <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
 
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
+    <a class="skip-link" href="#home">Skip to main content</a>
 
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -55,15 +53,15 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#appointments">My Appointments</a>
+                        <a class="nav-link" href="my_appointments.html">My Appointments</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#queue_summary">Queue and Summary</a>
+                        <a class="nav-link" href="queue_summary.html">Queue and Summary</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="about.html">About</a>
                     </li>
 
                 </ul>
@@ -130,10 +128,6 @@
                             This is a local classroom simulation. No real campus
                             booking, staff account or live queue exists.
                             The fixed simulation date is 7 December 2026.
-                        </p>
-
-                        <p>
-                            There are no login required.
                         </p>
 
                     </div>
@@ -215,6 +209,10 @@
 
         </div>
 
+        <div class="text-center my-4">
+            <div id="home-message" role="status" aria-live="polite"></div>
+            <button type="button" class="btn btn-outline-danger" onclick="resetDemo()">Reset Demo</button>
+        </div>
     </main>
 
 
@@ -224,9 +222,10 @@
         <p class="mb-0">@ITT588 Project 2026</p>
 
     </footer>
-    <script src="index.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/index.js"></script>
 <!-- Bootstrap JavaScript -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

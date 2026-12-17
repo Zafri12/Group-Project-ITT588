@@ -6,11 +6,12 @@
     <title>Queue and Summary</title>
 
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body class="page4" onload="startPage()">
+    <a class="skip-link" href="#main">Skip to main content</a>
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container-fluid">
@@ -74,8 +75,6 @@
 
             <section class="queue-heading">
                 <h1>Queue and Summary</h1>
-                <p>See who is waiting at each office, serve the next ticket and print your appointment history.</p>
-                <p class="alert alert-info">Classroom simulation only. Simulation date: 7 December 2026. No real queue exists.</p>
                 <p>Showing records for <strong id="current-user">DEMO01</strong></p>
             </section>
 
@@ -89,7 +88,7 @@
                     <option value="SOUTH_OFFICE">South Office</option>
                 </select>
                 <div id="queue-list"></div>
-                <p>Serve Next is a shared simulation control. It completes the first ticket in the selected office for every user.</p>
+                <p class="small">Shared simulation control</p>
                 <button class="btn btn-primary" type="button" onclick="serveNext()">Serve Next</button>
             </section>
 
@@ -110,7 +109,7 @@
     </footer>
 
     <script src="js/data.js"></script>
-    <script src="queue_summary.js"></script>
+    <script src="js/queue_summary.js"></script>
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
 
 </body>
