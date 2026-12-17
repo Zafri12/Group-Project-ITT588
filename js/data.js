@@ -20,7 +20,7 @@ const SERVICES = [
     "title": "Course Registration Enquiry",
     "description": "Get help with adding, dropping or checking your course registration for the semester.",
     "category": "CAT_AC",
-    "officeId": "SOUTH_OFFICE",
+    "officeId": "NORTH_OFFICE",
     "checklist": [
       "Bring your student ID",
       "Note the course codes you want to change",
@@ -33,7 +33,7 @@ const SERVICES = [
     "title": "Computer and Wi-Fi Support",
     "description": "Get help with laptop, software or campus Wi-Fi connection problems.",
     "category": "CAT_IT",
-    "officeId": "NORTH_OFFICE",
+    "officeId": "SOUTH_OFFICE",
     "checklist": [
       "Bring your student ID",
       "Bring the laptop or device with the problem",
@@ -99,7 +99,7 @@ const SLOTS = [
     "startTime": "09:20",
     "endTime": "09:40",
     "capacity": 1,
-    "otherReserved": 1
+    "otherReserved": 0
   },
   {
     "id": "T003",
@@ -225,7 +225,7 @@ const SLOTS = [
     "startTime": "10:00",
     "endTime": "10:20",
     "capacity": 1,
-    "otherReserved": 0
+    "otherReserved": 1
   },
   {
     "id": "T017",
