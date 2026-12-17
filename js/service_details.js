@@ -1,6 +1,3 @@
-// Person 2: Service and Slot Details view (service_details.html)
-// URL: service_details.html?id=SV_001  (optional: &slot=T003 to preselect a slot)
-
 const STORAGE_KEY = "itt588.queue.v1";
 const SIM_DATE_TEXT = "7 December 2026";
 const THEMES = [
@@ -9,11 +6,9 @@ const THEMES = [
 ];
 
 const $ = (id) => document.getElementById(id);
-let data = null;          // { services, slots, offices, categories }
-let service = null;       // current service
+let data = null;          
+let service = null;       
 let selectedSlotId = null;
-
-/* ---------- Data loading ---------- */
 
 function validateCatalogue(d) {
   const ids = (arr) => new Set(arr.map((x) => x.id));
@@ -29,8 +24,6 @@ function validateCatalogue(d) {
   }
 }
 
-/* ---------- Shared state (localStorage) ----------
-   Expected shape (agree with person 3): { appointments: [{id,userId,slotId,status,...}], selectedUserId, theme, ... } */
 function readState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -41,7 +34,7 @@ function readState() {
     return { appointments: [], selectedUserId: "DEMO01", theme: "light", broken: true };
   }
 }
-function writeTheme(theme) {          // read-modify-write so we never wipe other fields
+function writeTheme(theme) {          
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     const s = raw ? JSON.parse(raw) : {};
@@ -63,7 +56,7 @@ function applyTheme(id) {
   const theme = THEMES.find((t) => t.id === id) || THEMES[0];
   document.documentElement.setAttribute("data-theme", theme.id);
   const btn = $("theme-toggle");
-  btn.textContent = `Theme: ${theme.label}`;
+  btn.textContent = `Change Theme`;
   btn.setAttribute("aria-pressed", String(theme.id !== "light"));
   return theme.id;
 }
@@ -158,12 +151,10 @@ function openConfirm() {
 function confirmBooking() {
   const btn = $("cf-confirm");
   if (btn.disabled) return;
-  btn.disabled = true;                       // blocks double-click duplicates (F04)
+  btn.disabled = true;                       
   const userId = readState().selectedUserId;
   const slotId = selectedSlotId;
 
-  // Contract with person 3's booking.js:
-  //   window.CampusBooking.bookAppointment(userId, slotId) -> { ok: boolean, message: string }
   const api = window.CampusBooking;
   let result;
   if (api && typeof api.bookAppointment === "function") {
@@ -223,7 +214,7 @@ async function init() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  init();   // start loading data first, so a Bootstrap failure cannot block the page
+  init();   
   modal = window.bootstrap ? new window.bootstrap.Modal($("confirm-modal")) : null;
   let theme = applyTheme(readState().theme);
   $("theme-toggle").addEventListener("click", () => {

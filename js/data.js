@@ -1,6 +1,3 @@
-// data.js: shared data for all pages (replaces the JSON files so the site works from file://)
-// Load this file BEFORE each page's own script.
-
 const SERVICES = [
   {
     "id": "SV_001",

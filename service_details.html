@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Service Details | Campus Service Queue and Appointment Planner</title>
-  <!-- Bootstrap 5.3.3. Before submission, download these two files into vendor/ and change the paths (brief: bundled assets). -->
   <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -71,7 +70,6 @@
 
   <main id="main" class="container py-4" tabindex="-1">
 
-    <!-- Screen-reader announcements for every action result -->
     <div id="status" class="visually-hidden" role="status" aria-live="polite"></div>
 
     <div id="loading" class="text-center py-5">
@@ -79,7 +77,6 @@
       <p class="mt-2">Loading service details…</p>
     </div>
 
-    <!-- Error / unknown ID recovery (F03) -->
     <div id="problem" class="alert alert-warning d-none" role="alert">
       <h1 class="h4" id="problem-title"></h1>
       <p id="problem-text"></p>
@@ -133,7 +130,6 @@
     </article>
   </main>
 
-  <!-- Booking confirmation (Golden Rules 4 and 6: user can abandon unchanged) -->
   <div class="modal fade" id="confirm-modal" tabindex="-1" aria-labelledby="confirm-title" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content">
