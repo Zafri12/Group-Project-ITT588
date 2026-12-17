@@ -26,6 +26,7 @@
     line-height: 1.5;
 }
 .demo-user {
+    margin-top: 32px;
     margin-bottom: 32px;
     border-radius: 24px !important;
     padding: 28px !important;
@@ -246,35 +247,6 @@ footer p {
     line-height: 1.5;
 }
 
-/* high contrast and print for queue_summary and about */
-html[data-theme="high-contrast"] body.page4 {
-    background: #000;
-    color: #fff;
-}
-
-html[data-theme="high-contrast"] .page4 .table {
-    --bs-table-bg: #000;
-    --bs-table-color: #fff;
-    --bs-table-border-color: #fff;
-}
-
-html[data-theme="high-contrast"] .page4 .shadow {
-    background: #000;
-    border: 2px solid #fff;
-}
-
-html[data-theme="high-contrast"] .page4 .alert {
-    background: #000;
-    color: #fff;
-    border: 2px solid #fff;
-}
-
-html[data-theme="high-contrast"] .page4 select {
-    background: #000;
-    color: #fff;
-    border: 1px solid #fff;
-}
-
 @media print {
     .page4 nav,
     .page4 footer,
@@ -376,44 +348,6 @@ main:focus,
     background: var(--bs-primary);
     border-color: var(--bs-primary);
     color: #fff;
-}
-
-/* high contrast for service_details */
-html[data-theme="high-contrast"] body.page-details {
-    background: #000;
-    color: #fff;
-}
-
-html[data-theme="high-contrast"] .page-details .card,
-html[data-theme="high-contrast"] .page-details .modal-content {
-    background: #000;
-    color: #fff;
-    border: 2px solid #fff !important;
-}
-
-html[data-theme="high-contrast"] .page-details .alert {
-    background: #000;
-    color: #fff;
-    border: 2px solid #fff;
-}
-
-html[data-theme="high-contrast"] .page-details a:not(.btn):not(.nav-link):not(.navbar-brand) {
-    color: #ff0;
-}
-
-html[data-theme="high-contrast"] .page-details .slot-btn {
-    background: #000;
-    color: #fff;
-    border: 2px solid #fff;
-}
-
-html[data-theme="high-contrast"] .page-details .slot-btn[aria-pressed="true"] {
-    background: #fff;
-    color: #000;
-}
-
-html[data-theme="high-contrast"] .page-details .btn-close {
-    filter: invert(1);
 }
 
 /* theme css: purple and white */
@@ -543,26 +477,40 @@ h6 {
     z-index: 9999;
 }
 
+/* black and magenta high contrast */
 /* high contrast theme for all pages */
+@media screen {
 html[data-theme="high-contrast"] body {
     background: #000;
     color: #fff;
 }
 
-html[data-theme="high-contrast"] a {
-    color: #ff0;
-}
-
-html[data-theme="high-contrast"] .bg-primary,
-html[data-theme="high-contrast"] footer {
-    background-color: #000 !important;
-    border: 2px solid #fff;
+html[data-theme="high-contrast"] h1,
+html[data-theme="high-contrast"] h2,
+html[data-theme="high-contrast"] h3,
+html[data-theme="high-contrast"] h4,
+html[data-theme="high-contrast"] h5,
+html[data-theme="high-contrast"] h6,
+html[data-theme="high-contrast"] a,
+html[data-theme="high-contrast"] .text-muted,
+html[data-theme="high-contrast"] .text-success,
+html[data-theme="high-contrast"] .text-danger,
+html[data-theme="high-contrast"] .navbar .nav-link,
+html[data-theme="high-contrast"] .navbar-brand {
     color: #fff !important;
 }
 
-html[data-theme="high-contrast"] .navbar .nav-link,
-html[data-theme="high-contrast"] .navbar-brand {
-    color: #ff0 !important;
+html[data-theme="high-contrast"] .bg-primary,
+html[data-theme="high-contrast"] .bg-secondary,
+html[data-theme="high-contrast"] .bg-dark,
+html[data-theme="high-contrast"] footer {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-bottom: 2px solid #e040fb;
+}
+
+html[data-theme="high-contrast"] .homepage-image {
+    background: linear-gradient(135deg, #000 30%, #4a0066);
 }
 
 html[data-theme="high-contrast"] .card,
@@ -573,63 +521,64 @@ html[data-theme="high-contrast"] .modal-content,
 html[data-theme="high-contrast"] .list-group-item,
 html[data-theme="high-contrast"] .form-control,
 html[data-theme="high-contrast"] .form-select {
-    background: #000 !important;
+    background-color: #14061c !important;
     color: #fff !important;
-    border: 2px solid #fff !important;
+    border: 2px solid #e040fb !important;
 }
 
-html[data-theme="high-contrast"] .table {
-    --bs-table-bg: #000;
+html[data-theme="high-contrast"] .form-control::placeholder {
+    color: #ddd;
+}
+
+html[data-theme="high-contrast"] .form-select {
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23fff' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+html[data-theme="high-contrast"] .table,
+html[data-theme="high-contrast"] .table > thead {
+    --bs-table-bg: #14061c;
     --bs-table-color: #fff;
-    --bs-table-border-color: #fff;
+    --bs-table-border-color: #e040fb;
 }
 
-html[data-theme="high-contrast"] .text-muted,
-html[data-theme="high-contrast"] .text-success,
-html[data-theme="high-contrast"] .text-danger {
-    color: #fff !important;
-}
-
-html[data-theme="high-contrast"] .btn-primary,
-html[data-theme="high-contrast"] .btn-success {
-    --bs-btn-bg: #ff0;
-    --bs-btn-color: #000;
-    --bs-btn-border-color: #ff0;
-    --bs-btn-hover-bg: #fff;
-    --bs-btn-hover-color: #000;
-    --bs-btn-disabled-bg: #555;
-    --bs-btn-disabled-color: #fff;
-}
-
-html[data-theme="high-contrast"] .btn-outline-primary,
-html[data-theme="high-contrast"] .btn-outline-secondary,
-html[data-theme="high-contrast"] .btn-outline-danger,
-html[data-theme="high-contrast"] .btn-outline-light {
+html[data-theme="high-contrast"] .btn {
+    --bs-btn-bg: #a100c2;
     --bs-btn-color: #fff;
-    --bs-btn-border-color: #fff;
-    --bs-btn-hover-bg: #fff;
-    --bs-btn-hover-color: #000;
+    --bs-btn-border-color: #e040fb;
+    --bs-btn-hover-bg: #6d0085;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #fff;
+    --bs-btn-active-bg: #6d0085;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: #fff;
+    --bs-btn-disabled-bg: #262626;
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-border-color: #fff;
 }
 
-html[data-theme="high-contrast"] h1,
-html[data-theme="high-contrast"] h2,
-html[data-theme="high-contrast"] h3,
-html[data-theme="high-contrast"] h4,
-html[data-theme="high-contrast"] h5,
-html[data-theme="high-contrast"] h6 {
+html[data-theme="high-contrast"] .slot-btn {
+    background-color: #a100c2;
     color: #fff;
 }
 
-html[data-theme="high-contrast"] .text-bg-dark,
-html[data-theme="high-contrast"] .text-bg-secondary,
-html[data-theme="high-contrast"] .bg-dark,
-html[data-theme="high-contrast"] .bg-secondary {
-    background-color: #000 !important;
-    border: 2px solid #fff;
-    color: #fff !important;
+html[data-theme="high-contrast"] .slot-btn[aria-pressed="true"] {
+    background-color: #6d0085;
+    border: 4px solid #fff;
+}
+
+html[data-theme="high-contrast"] .slot-btn.is-full {
+    background-color: #262626;
+    border: 2px dashed #fff;
+    opacity: 1;
+}
+
+html[data-theme="high-contrast"] .btn-close {
+    filter: invert(1);
 }
 
 html[data-theme="high-contrast"] :focus-visible {
-    outline-color: #ff0;
+    outline: 3px solid #fff;
+    outline-offset: 2px;
     box-shadow: none;
+}
 }
