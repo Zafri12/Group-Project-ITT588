@@ -1,4 +1,4 @@
-'use strict';
+
 const KEY = 'itt588.queue.v1';
 let data = { selectedUserId: 'DEMO01', appointments: [] };
 
