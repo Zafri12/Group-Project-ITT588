@@ -103,4 +103,15 @@ function clearFilters() {
 document.getElementById('enter-button').addEventListener('click', enterSearch);
 document.getElementById('clear-button').addEventListener('click', clearFilters);
 
+// Press Enter in the search box or any filter to run the search
+[searchBox, categorySelect, officeSelect, availabilitySelect, sortSelect]
+    .forEach(function (field) {
+        field.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                enterSearch();
+            }
+        });
+    });
+
 loadServices();

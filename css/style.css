@@ -1,4 +1,12 @@
 /* homepage css*/
+html, body {
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
 .homepage-background {
     width: 100%;
     min-height: 250px;
@@ -81,9 +89,14 @@
     font-size: 13px;
 }
 
+main {
+    flex: 1 0 auto;   /* main takes all the spare space */
+}
+
 footer {
     padding: 16px 32px;
     text-align: center;
+    flex-shrink: 0;
 }
 
 footer p {
